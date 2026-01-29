@@ -1,0 +1,27 @@
+name: riverpod_ecommerce
+description: "A simple Flutter e-commerce app to experiment with Riverpod for reactive state management, cart handling, and clean UI/logic separation"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_riverpod: ^3.0.3
+  riverpod_annotation: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  riverpod_generator: ^3.0.0
+  build_runner: ^2.7.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
